@@ -13,7 +13,7 @@ not examined.
 
 The proof covers the text layer. It does not read images: a scanned page is not examined. The full list is under [Limits](#limits).
 
-Claude Code wrote this code under my direction. On every pull request I approved the change in a comment naming what I checked, then merged it. One example: [pull request 6](https://github.com/ampaduchris/inkproof/pull/6), where the failing tests came first.
+Claude Code wrote this code under my direction. I approved and merged every pull request. One example: [pull request 6](https://github.com/ampaduchris/inkproof/pull/6), where the failing tests came first.
 
 ## Demo
 
