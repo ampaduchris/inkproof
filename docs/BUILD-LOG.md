@@ -16,5 +16,6 @@ Append-only. Read first, written last. One row per session.
 | 2026-11-21 | 1.8 | Sonnet 5.5 | medium (app session record) | 7 (from the timer hook start 16:29:40Z) | V1-V6 PASS | 5 | https://github.com/ampaduchris/inkproof/pull/14 |
 | 2026-11-21 | 1.9 | Sonnet 5.5 | medium (app session record) | 25 (from the timer hook start 16:45:17Z) | V1-V6 PASS | 4 | https://github.com/ampaduchris/inkproof/pull/15 |
 | 2026-11-21 | 1.10 | Sonnet 5.5 | low (app session record) at start; raised to high by the owner mid-session for the review pass | 34 (from the timer hook start 17:18:17Z to 17:52Z) | V1-V6 PASS | 3 | https://github.com/ampaduchris/inkproof/pull/16 |
+| 2026-12-18 | show-1 | Opus 5.5 | medium (requested; not machine-verified) | not timed | 448 tests pass, 1 expected failure; trace 0 untested MUST; GIF frames looked at; publish job not run | 1 | https://github.com/ampaduchris/inkproof/pull/20 |
 
 CI Python versions chosen in session 1.1: 3.11, 3.12, 3.13. Python 3.14 not included; wheel availability for every dependency not checked. Runner: ubuntu-24.04.

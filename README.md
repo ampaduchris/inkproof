@@ -17,9 +17,11 @@ Claude Code wrote this code under my direction. I approved and merged every pull
 
 ## Demo
 
-[A 17-second terminal recording](docs/demo.cast) (asciicast format; play it with `asciinema play docs/demo.cast`). It runs `inkproof audit` on `examples/statement.pdf`, which reports 4 leaks and exits 1. It runs `inkproof apply`, which removes them and exits 0. It runs `inkproof audit` on the output, which finds no leak and exits 0.
+![A terminal recording: inkproof finds 4 leaks, removes them, and finds none on the second audit.](docs/demo.gif)
 
-`scripts/make_demo.py` makes the recording. It runs the real commands on the example files and writes their real output.
+The same recording is kept as text in [docs/demo.cast](docs/demo.cast). It runs `inkproof audit` on `examples/statement.pdf`, which reports 4 leaks and exits 1. It runs `inkproof apply`, which removes them and exits 0. It runs `inkproof audit` on the output, which finds no leak and exits 0.
+
+`scripts/make_demo.py` makes the recording. It runs the real commands on the example files and writes their real output. `scripts/cast_to_gif.py` draws it as the picture above.
 
 ## Install
 
