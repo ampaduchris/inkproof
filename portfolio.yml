@@ -4,6 +4,6 @@ stack: [python, uv, pymupdf, pdfminer.six, typer, pypdf, pytest, hypothesis, mut
 tests: 448
 release: v1.0.0
 released_on: 2026-11-21
-demo_url: https://github.com/ampaduchris/inkproof/blob/main/docs/demo.cast
+demo_url: https://github.com/ampaduchris/inkproof#demo
 repo_url: https://github.com/ampaduchris/inkproof
 example_pr_url: https://github.com/ampaduchris/inkproof/pull/6
